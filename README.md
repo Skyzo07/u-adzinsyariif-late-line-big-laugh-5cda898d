@@ -6,25 +6,26 @@
 
 One short line: the funniest excuse for being late to work.
 
-> My phone updated overnight and moved me to a different time zone.
+> My GPS rerouted me through three counties and a brief existential crisis.
 
-65 characters, one line. A phone's overnight update silently shifting
-the clock is a modern, straight-faced lateness story a boss might
-actually hear — and the twist (waking up in a different time zone)
-lands inside the line itself, with no explanation needed. It is not a
-stock traffic or alarm excuse, and the wording is tight enough to get
-in one read.
+73 characters, one line. A GPS reroute through three counties and a
+brief existential crisis is a straight-faced lateness story a boss
+might actually hear — and the twist (the detour escalating into an
+existential crisis) lands inside the line itself, with no explanation
+needed. It is not a stock traffic or alarm excuse, and the wording is
+tight enough to get in one read.
 
 ## How it is chosen
 
 Eight candidates were drafted against the judge's brief, in its
 criterion order: on-subject late-for-work excuse first, then a sharp
 twist landing in the line, freshness, punchy wording, and a believable
-straight face. The provisional pick above ranked first — ahead of the
-GPS reroute ("My GPS rerouted me through three counties and a brief
-existential crisis.") and the broken snooze button — and the full pool
-and ranking live in `candidates.md` beside this repo. A CrowLLM
-pairwise judge panel will decide the final line before submission.
+straight face. The builder's provisional pick was the phone update
+("My phone updated overnight and moved me to a different time
+zone."), but a CrowLLM pairwise judge panel overruled it and picked
+the GPS reroute line above — combined means 76.67 / 111.67 / 90.0,
+with 2 of 3 judges picking the GPS line. The full pool and ranking
+live in `candidates.md` beside this repo.
 
 ## Entry
 
@@ -38,10 +39,10 @@ Run it locally:
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-cat out/entry.txt   # My phone updated overnight and moved me to a different time zone.
+cat out/entry.txt   # My GPS rerouted me through three counties and a brief existential crisis.
 ```
 
-Verified 3 Dec 2026: the program writes exactly `My phone updated
-overnight and moved me to a different time zone.` (65 characters, one
-line, no trailing newline) to `entry.txt`, passing the gate (1–140
-characters, not only whitespace).
+Verified 3 Dec 2026: the program writes exactly `My GPS rerouted
+me through three counties and a brief existential crisis.` (73
+characters, one line, no trailing newline) to `entry.txt`, passing
+the gate (1–140 characters, not only whitespace).

@@ -7,12 +7,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The excuse. A phone's overnight update silently shifting the clock is
-// a modern, straight-faced lateness story a boss might actually hear —
-// and the twist (waking up in a different time zone) lands inside the
-// line itself, with no explanation needed.
+// The excuse. A GPS reroute through three counties and a brief
+// existential crisis is a straight-faced lateness story a boss might
+// actually hear — and the twist lands inside the line itself, with
+// no explanation needed.
 const LINE =
-  "My phone updated overnight and moved me to a different time zone.";
+  "My GPS rerouted me through three counties and a brief existential crisis.";
 
 // Gate from the competition rules: /output/entry.txt must be UTF-8 text
 // of 1 to 140 characters, not only whitespace, on a single line.
